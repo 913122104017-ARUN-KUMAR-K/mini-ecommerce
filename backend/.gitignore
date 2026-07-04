@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+backend/.env
+frontend/node_modules/
+# Environment variables
+.env
+
+
+# Logs
+logs
+*.log
+
+
+# Dependency directories
+jspm_packages/
+
+# Build folders
+dist/
+build/
